@@ -23,6 +23,8 @@
 - 3분 × 3라운드
 
 ## 5. 영상 / 메모
--
+- 마운트 암바: [▶ 한국어](https://www.youtube.com/results?search_query=%EB%A7%88%EC%9A%B4%ED%8A%B8+%EC%95%94%EB%B0%94) · [▶ English](https://www.youtube.com/results?search_query=armbar+from+mount+BJJ)
+- 리어네이키드 초크: [▶ 한국어](https://www.youtube.com/results?search_query=%EB%A6%AC%EC%96%B4%EB%84%A4%EC%9D%B4%ED%82%A4%EB%93%9C+%EC%B4%88%ED%81%AC) · [▶ English](https://www.youtube.com/results?search_query=rear+naked+choke+BJJ)
+- 메모:
 
 [← 목차로](../fight.md)

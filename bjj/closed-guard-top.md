@@ -22,7 +22,7 @@
 - 횟수 / 라운드: 2분 × 4라운드
 
 ## 5. 영상 / 메모
-- 참고 영상:
+- 참고 영상: [▶ 한국어](https://www.youtube.com/results?search_query=%EC%A3%BC%EC%A7%93%EC%88%98+%ED%81%B4%EB%A1%9C%EC%A6%88%EB%93%9C+%EA%B0%80%EB%93%9C+%EB%B8%8C%EB%A0%88%EC%9D%B4%ED%81%AC) · [▶ English](https://www.youtube.com/results?search_query=BJJ+closed+guard+break+posture)
 - 스파링에서 느낀 점:
 
 [← 목차로](../fight.md)

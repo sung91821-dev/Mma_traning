@@ -23,7 +23,7 @@
 - 횟수 / 라운드: 3분 × 3라운드
 
 ## 5. 영상 / 메모
-- 참고 영상:
+- 참고 영상: [▶ 한국어](https://www.youtube.com/results?search_query=%EC%9B%90%ED%88%AC+%EC%9E%BD+%ED%81%AC%EB%A1%9C%EC%8A%A4+%EA%B8%B0%EB%B3%B8) · [▶ English](https://www.youtube.com/results?search_query=jab+cross+one+two+boxing+technique)
 - 스파링에서 느낀 점:
 
 [← 목차로](../fight.md)

@@ -28,6 +28,8 @@
 - 체인 A, B를 쉐도우(파트너 저항 0%)로 각 10세트 → 저항 30% → 라이브
 
 ## 6. 영상 / 메모
--
+- 힙범프 스윕 기무라 길로틴: [▶ 한국어](https://www.youtube.com/results?search_query=%ED%9E%99%EB%B2%94%ED%94%84+%EC%8A%A4%EC%9C%95+%EA%B8%B0%EB%AC%B4%EB%9D%BC+%EA%B8%B8%EB%A1%9C%ED%8B%B4) · [▶ English](https://www.youtube.com/results?search_query=hip+bump+sweep+kimura+guillotine+combo)
+- 트라이앵글 암바 오모플라타: [▶ 한국어](https://www.youtube.com/results?search_query=%ED%8A%B8%EB%9D%BC%EC%9D%B4%EC%95%B5%EA%B8%80+%EC%95%94%EB%B0%94+%EC%98%A4%EB%AA%A8%ED%94%8C%EB%9D%BC%ED%83%80) · [▶ English](https://www.youtube.com/results?search_query=triangle+armbar+omoplata+chain)
+- 메모:
 
 [← 목차로](../fight.md)

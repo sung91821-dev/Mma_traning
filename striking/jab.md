@@ -22,7 +22,7 @@
 - 횟수 / 라운드: 3분 × 3라운드
 
 ## 5. 영상 / 메모
-- 참고 영상:
+- 참고 영상: [▶ 한국어](https://www.youtube.com/results?search_query=%EC%9E%BD+%ED%8C%A8%EB%A6%AC+%EC%8A%AC%EB%A6%BD+%EC%B9%B4%EC%9A%B4%ED%84%B0) · [▶ English](https://www.youtube.com/results?search_query=jab+parry+slip+counter+boxing)
 - 스파링에서 느낀 점:
 
 [← 목차로](../fight.md)

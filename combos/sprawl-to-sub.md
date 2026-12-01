@@ -23,6 +23,8 @@
 - 파트너 슛 → 스프롤 → 프런트 헤드락 그립까지 20회 → 반응 랜덤 라이브
 
 ## 5. 영상 / 메모
--
+- 프런트 헤드락 길로틴: [▶ 한국어](https://www.youtube.com/results?search_query=%ED%94%84%EB%9F%B0%ED%8A%B8+%ED%97%A4%EB%93%9C%EB%9D%BD+%EA%B8%B8%EB%A1%9C%ED%8B%B4) · [▶ English](https://www.youtube.com/results?search_query=front+headlock+guillotine)
+- 다스 초크: [▶ 한국어](https://www.youtube.com/results?search_query=%EB%8B%A4%EC%8A%A4+%EC%B4%88%ED%81%AC) · [▶ English](https://www.youtube.com/results?search_query=darce+choke+from+front+headlock)
+- 메모:
 
 [← 목차로](../fight.md)

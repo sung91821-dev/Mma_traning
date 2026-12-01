@@ -22,7 +22,7 @@
 - 횟수 / 라운드: 1분 × 5라운드
 
 ## 5. 영상 / 메모
-- 참고 영상:
+- 참고 영상: [▶ 한국어](https://www.youtube.com/results?search_query=%EC%96%B8%EB%8D%94%ED%9B%85+%EC%8B%B8%EC%9B%80+%ED%81%B4%EB%A6%B0%EC%B9%98) · [▶ English](https://www.youtube.com/results?search_query=underhook+fighting+clinch+wrestling)
 - 스파링에서 느낀 점:
 
 [← 목차로](../fight.md)

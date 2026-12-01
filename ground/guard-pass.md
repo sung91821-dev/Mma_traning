@@ -22,7 +22,7 @@
 - 횟수 / 라운드: 2분 × 4라운드
 
 ## 5. 영상 / 메모
-- 참고 영상:
+- 참고 영상: [▶ 한국어](https://www.youtube.com/results?search_query=%EC%A3%BC%EC%A7%93%EC%88%98+%EA%B0%80%EB%93%9C+%EB%A6%AC%ED%85%90%EC%85%98+%EC%83%88%EC%9A%B0%EB%B9%BC%EA%B8%B0) · [▶ English](https://www.youtube.com/results?search_query=BJJ+guard+retention+shrimp+frame)
 - 스파링에서 느낀 점:
 
 [← 목차로](../fight.md)

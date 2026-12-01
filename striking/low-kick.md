@@ -22,7 +22,7 @@
 - 횟수 / 라운드: 양쪽 각 20회
 
 ## 5. 영상 / 메모
-- 참고 영상:
+- 참고 영상: [▶ 한국어](https://www.youtube.com/results?search_query=%EB%A1%9C%EC%9A%B0%ED%82%A5+%EC%B2%B4%ED%81%AC+%EB%B0%A9%EC%96%B4) · [▶ English](https://www.youtube.com/results?search_query=how+to+check+a+low+kick+MMA)
 - 스파링에서 느낀 점:
 
 [← 목차로](../fight.md)

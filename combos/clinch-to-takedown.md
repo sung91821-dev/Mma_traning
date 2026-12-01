@@ -23,6 +23,8 @@
 - 언더훅 파이팅 1분 → 바디락 테이크다운만 라이브 → 하프가드 패스 포지셔널
 
 ## 5. 영상 / 메모
--
+- 바디락 테이크다운: [▶ 한국어](https://www.youtube.com/results?search_query=%EB%B0%94%EB%94%94%EB%9D%BD+%ED%85%8C%EC%9D%B4%ED%81%AC%EB%8B%A4%EC%9A%B4) · [▶ English](https://www.youtube.com/results?search_query=body+lock+takedown+trip+MMA)
+- 하프가드 패스: [▶ 한국어](https://www.youtube.com/results?search_query=%ED%95%98%ED%94%84%EA%B0%80%EB%93%9C+%ED%8C%A8%EC%8A%A4) · [▶ English](https://www.youtube.com/results?search_query=half+guard+pass+BJJ)
+- 메모:
 
 [← 목차로](../fight.md)

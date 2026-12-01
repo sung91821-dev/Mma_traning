@@ -22,7 +22,7 @@
 - 횟수 / 라운드: 1분 × 6라운드
 
 ## 5. 영상 / 메모
-- 참고 영상:
+- 참고 영상: [▶ 한국어](https://www.youtube.com/results?search_query=%EC%A3%BC%EC%A7%93%EC%88%98+%EB%B0%B1+%EC%9D%B4%EC%8A%A4%EC%BC%80%EC%9D%B4%ED%94%84) · [▶ English](https://www.youtube.com/results?search_query=BJJ+back+escape+rear+naked+choke+defense)
 - 스파링에서 느낀 점:
 
 [← 목차로](../fight.md)

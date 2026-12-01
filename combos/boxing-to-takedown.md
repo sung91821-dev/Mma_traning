@@ -24,6 +24,8 @@
 - 섀도 원투-슛 20회 → 미트잡이가 원투 받은 뒤 슛 받아주기 → 라이브(타격+테이크다운만)
 
 ## 5. 영상 / 메모
--
+- 원투 후 더블렉: [▶ 한국어](https://www.youtube.com/results?search_query=%EC%9B%90%ED%88%AC+%ED%9B%84+%EB%8D%94%EB%B8%94%EB%A0%89) · [▶ English](https://www.youtube.com/results?search_query=jab+cross+double+leg+MMA)
+- 레벨 체인지 더블렉: [▶ 한국어](https://www.youtube.com/results?search_query=%EB%A0%88%EB%B2%A8+%EC%B2%B4%EC%9D%B8%EC%A7%80+%EB%8D%94%EB%B8%94%EB%A0%89) · [▶ English](https://www.youtube.com/results?search_query=double+leg+takedown+level+change)
+- 메모:
 
 [← 목차로](../fight.md)

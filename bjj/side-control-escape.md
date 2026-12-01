@@ -22,7 +22,7 @@
 - 횟수 / 라운드: 2분 × 4라운드
 
 ## 5. 영상 / 메모
-- 참고 영상:
+- 참고 영상: [▶ 한국어](https://www.youtube.com/results?search_query=%EC%A3%BC%EC%A7%93%EC%88%98+%EC%82%AC%EC%9D%B4%EB%93%9C+%EC%BB%A8%ED%8A%B8%EB%A1%A4+%ED%83%88%EC%B6%9C) · [▶ English](https://www.youtube.com/results?search_query=BJJ+side+control+escape+frames)
 - 스파링에서 느낀 점:
 
 [← 목차로](../fight.md)

@@ -23,6 +23,8 @@
 
 ## 5. 영상 / 메모
 - 참고 영상:
+  - 업아: [▶ 한국어](https://www.youtube.com/results?search_query=%EC%A3%BC%EC%A7%93%EC%88%98+%EB%A7%88%EC%9A%B4%ED%8A%B8+%ED%83%88%EC%B6%9C+%EC%97%85%EC%95%84) · [▶ English](https://www.youtube.com/results?search_query=BJJ+mount+escape+upa+trap+and+roll)
+  - 엘보-니: [▶ 한국어](https://www.youtube.com/results?search_query=%EC%97%98%EB%B3%B4+%EB%8B%88+%EC%9D%B4%EC%8A%A4%EC%BC%80%EC%9D%B4%ED%94%84) · [▶ English](https://www.youtube.com/results?search_query=elbow+knee+escape+mount+BJJ)
 - 스파링에서 느낀 점:
 
 [← 목차로](../fight.md)

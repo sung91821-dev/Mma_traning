@@ -22,7 +22,7 @@
 - 횟수 / 라운드: 2분 × 3라운드
 
 ## 5. 영상 / 메모
-- 참고 영상:
+- 참고 영상: [▶ 한국어](https://www.youtube.com/results?search_query=%EC%8A%A4%ED%94%84%EB%A1%A4+%ED%85%8C%EC%9D%B4%ED%81%AC%EB%8B%A4%EC%9A%B4+%EB%B0%A9%EC%96%B4) · [▶ English](https://www.youtube.com/results?search_query=sprawl+takedown+defense+MMA)
 - 스파링에서 느낀 점:
 
 [← 목차로](../fight.md)

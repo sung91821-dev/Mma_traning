@@ -1,0 +1,11 @@
+title: MMA 수련 노트
+description: 상대 패턴 → 나의 판단 · 주짓수 · 연계 구성
+theme: jekyll-theme-cayman
+lang: ko
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: false
+exclude:
+  - README.md

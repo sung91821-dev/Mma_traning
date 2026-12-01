@@ -1,11 +1,16 @@
 title: MMA 수련 노트
-description: 상대 패턴 → 나의 판단 · 주짓수 · 연계 구성
+description: 격투 트레이닝 · 격투를 위한 헬스 트레이닝
 theme: jekyll-theme-cayman
 lang: ko
 plugins:
   - jekyll-relative-links
+  - jekyll-optional-front-matter
+  - jekyll-default-layout
+  - jekyll-titles-from-headings
 relative_links:
   enabled: true
   collections: false
 exclude:
   - README.md
+  - TEMPLATE.md
+  - TEMPLATE-attack.md

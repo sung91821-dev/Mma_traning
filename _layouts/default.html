@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: "ko" }}">
+  <head>
+    <meta charset="UTF-8">
+{% seo %}
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#157878">
+    <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
+    <style>
+      .site-tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin-top: 1rem; }
+      .site-tabs .btn { margin: 0; }
+      .site-tabs .btn.active { background-color: rgba(255,255,255,.35); border-color: rgba(255,255,255,.6); font-weight: 700; }
+    </style>
+  </head>
+  <body>
+    <header class="page-header" role="banner">
+      <h1 class="project-name">{{ site.title }}</h1>
+      <h2 class="project-tagline">{{ site.description }}</h2>
+      {% assign in_gym = page.url | slice: 0, 5 %}
+      <nav class="site-tabs">
+        <a href="{{ '/' | relative_url }}" class="btn{% if in_gym != '/gym/' %} active{% endif %}">🥋 수련 노트</a>
+        <a href="{{ '/gym/' | relative_url }}" class="btn{% if in_gym == '/gym/' %} active{% endif %}">🏋️ 헬스장 트레이닝</a>
+      </nav>
+    </header>
+    <main id="content" class="main-content" role="main">
+      {{ content }}
+      <footer class="site-footer">
+        <span class="site-footer-owner"><a href="{{ site.github.repository_url }}">GitHub 저장소</a></span>
+      </footer>
+    </main>
+  </body>
+</html>

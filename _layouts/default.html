@@ -31,24 +31,30 @@
       .main-content blockquote { color: var(--muted); border-left-color: var(--red); }
       .site-footer { border-top-color: var(--line); color: var(--muted); }
       .site-footer a { color: var(--muted); }
+      .home-link, .home-link:hover { color: #fff; text-decoration: none; }
+      .home-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin: 1.5rem 0 2rem; }
+      .main-content a.home-card { display: flex; flex-direction: column; gap: .4rem; padding: 1.6rem 1.4rem; border-radius: 14px; color: #fff; text-decoration: none;
+        background: linear-gradient(135deg, #b30000, #ff2e2e 55%, #ff7a00); box-shadow: 0 6px 24px rgba(255,46,46,.25); transition: transform .15s; }
+      .main-content a.home-card.gym { background: linear-gradient(135deg, #ff7a00, #ff2e2e 55%, #6e0000); box-shadow: 0 6px 24px rgba(255,122,0,.25); }
+      .main-content a.home-card:hover { transform: translateY(-3px); color: #fff; }
+      .home-card-icon { font-size: 2.4rem; line-height: 1; }
+      .home-card-title { font-size: 1.35rem; font-weight: 800; }
+      .home-card-desc { font-size: .95rem; opacity: .9; }
     </style>
   </head>
   <body>
-    {% assign in_gym = page.url | slice: 0, 5 %}
-    <header class="page-header{% if in_gym == '/gym/' %} gym{% endif %}" role="banner">
-      <h1 class="project-name">{{ site.title }}</h1>
+    {% assign in_gym = page.url | slice: 0, 5 %}{% if page.url == '/' %}{% assign section = 'home' %}{% elsif in_gym == '/gym/' %}{% assign section = 'gym' %}{% else %}{% assign section = 'fight' %}{% endif %}
+    <header class="page-header{% if section == 'gym' %} gym{% endif %}" role="banner">
+      <h1 class="project-name"><a href="{{ '/' | relative_url }}" class="home-link">{{ site.title }}</a></h1>
       <h2 class="project-tagline">{{ site.description }}</h2>
-      {% assign in_gym = page.url | slice: 0, 5 %}
       <nav class="site-tabs">
-        <a href="{{ '/' | relative_url }}" class="btn{% if in_gym != '/gym/' %} active{% endif %}">🥋 수련 노트</a>
-        <a href="{{ '/gym/' | relative_url }}" class="btn{% if in_gym == '/gym/' %} active{% endif %}">🏋️ 헬스장 트레이닝</a>
+        <a href="{{ '/' | relative_url }}" class="btn{% if section == 'home' %} active{% endif %}">🏠 홈</a>
+        <a href="{{ '/fight.html' | relative_url }}" class="btn{% if section == 'fight' %} active{% endif %}">🥋 격투 트레이닝</a>
+        <a href="{{ '/gym/' | relative_url }}" class="btn{% if section == 'gym' %} active{% endif %}">🏋️ 헬스 트레이닝</a>
       </nav>
     </header>
     <main id="content" class="main-content" role="main">
       {{ content }}
-      <footer class="site-footer">
-        <span class="site-footer-owner"><a href="{{ site.github.repository_url }}">GitHub 저장소</a></span>
-      </footer>
     </main>
   </body>
 </html>

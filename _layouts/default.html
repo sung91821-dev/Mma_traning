@@ -4,16 +4,38 @@
     <meta charset="UTF-8">
 {% seo %}
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#157878">
+    <meta name="theme-color" content="#d10000">
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
     <style>
+      :root { --bg:#0d0d0f; --panel:#17171b; --text:#ececec; --muted:#a6a6ad; --red:#ff2e2e; --orange:#ff7a00; --line:#2c2c33; }
+      body { background: var(--bg); color: var(--text); }
+      .page-header { background: linear-gradient(120deg, #b30000 0%, var(--red) 45%, var(--orange) 100%); }
+      .page-header.gym { background: linear-gradient(120deg, #ff7a00 0%, #ff2e2e 50%, #8b0000 100%); }
+      .project-name { text-transform: uppercase; letter-spacing: .04em; font-weight: 800; }
       .site-tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin-top: 1rem; }
-      .site-tabs .btn { margin: 0; }
-      .site-tabs .btn.active { background-color: rgba(255,255,255,.35); border-color: rgba(255,255,255,.6); font-weight: 700; }
+      .site-tabs .btn { margin: 0; color: #fff; }
+      .site-tabs .btn.active { background-color: #0d0d0f; border-color: #0d0d0f; font-weight: 700; }
+      .main-content { color: var(--text); }
+      .main-content h1, .main-content h2, .main-content h3, .main-content h4 { color: var(--orange); }
+      .main-content h2 { border-bottom: 2px solid var(--red); padding-bottom: .3rem; }
+      .main-content a { color: #ff5a4d; }
+      .main-content a:hover { color: var(--orange); }
+      .main-content strong { color: #fff; }
+      .main-content hr { background-color: var(--line); height: 1px; border: 0; }
+      .main-content table th { background: #2a0d0d; color: #fff; border-color: var(--line); }
+      .main-content table td { border-color: var(--line); }
+      .main-content table tr:nth-child(even) td { background: var(--panel); }
+      .main-content code { background: #26262c; color: #ffb36b; }
+      .main-content pre { background: var(--panel); border: 1px solid var(--line); }
+      .main-content pre code { color: #ffd2a6; background: transparent; }
+      .main-content blockquote { color: var(--muted); border-left-color: var(--red); }
+      .site-footer { border-top-color: var(--line); color: var(--muted); }
+      .site-footer a { color: var(--muted); }
     </style>
   </head>
   <body>
-    <header class="page-header" role="banner">
+    {% assign in_gym = page.url | slice: 0, 5 %}
+    <header class="page-header{% if in_gym == '/gym/' %} gym{% endif %}" role="banner">
       <h1 class="project-name">{{ site.title }}</h1>
       <h2 class="project-tagline">{{ site.description }}</h2>
       {% assign in_gym = page.url | slice: 0, 5 %}

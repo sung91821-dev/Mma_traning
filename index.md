@@ -22,5 +22,5 @@
 | [1. 타격 거리](fight.md#1-타격-거리-striking) | [1. 근력 · 파워 (헬스 A)](gym/strength-power.md) |
 | [2. 클린치 · 테이크다운](fight.md#2-클린치--테이크다운-clinch) | [2. 그립 · 목](gym/grip-neck.md) |
 | [3. 그라운드 · 주짓수](fight.md#3-그라운드--주짓수-ground--bjj) | [3. 컨디셔닝 서킷 (헬스 B)](gym/conditioning.md) |
-| [4. 내 공격 → 상대 반응](fight.md#4-내-공격--상대-예상-반응-my-attack) | [주간 루틴](gym/index.md#주간-루틴) |
-| [5. 연계 구성](fight.md#5-연계-구성-복싱--레슬링--주짓수-combos) | [기록](gym/index.md#기록) |
+| [4. 내 공격 → 상대 반응](fight.md#4-내-공격--상대-예상-반응-my-attack) | [4. 주짓수 가동성 루틴](gym/mobility.md) |
+| [5. 연계 구성](fight.md#5-연계-구성-복싱--레슬링--주짓수-combos) | [주간 루틴](gym/index.md#주간-루틴) · [기록](gym/index.md#기록) |
